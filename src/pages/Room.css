@@ -1,0 +1,188 @@
+/* ---------------- Hero Section ---------------- */
+.rooms-hero {
+  background: url("/placeholder-rooms-banner.jpg") center/cover no-repeat;
+  background-size: cover;
+  min-height: 350px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-shadow: 1px 1px 10px rgba(0,0,0,0.7);
+  padding: 50px 20px;
+}
+
+/* Hero Title */
+.rooms-hero-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--gold);
+  text-align: center;
+  overflow: hidden;
+  display: inline-block;
+  white-space: nowrap; /* keep single line on desktop */
+  margin-bottom: 10px;
+}
+
+/* Allow wrapping on mobile */
+@media(max-width:768px){
+  .rooms-hero-title {
+    font-size: 1.8rem;
+    white-space: normal; /* allow line breaks */
+    word-wrap: break-word;
+    line-height: 1.2;
+  }
+}
+
+/* Hero Subtitle */
+.rooms-hero-subtitle {
+  font-size: 1.2rem;
+  color: #fff;
+  margin-top: 10px;
+  opacity: 0;
+  animation: fadeInUp 1s forwards;
+  animation-delay: 1.5s; /* appears after title */
+}
+
+/* ---------------- Letter Animation ---------------- */
+.animate-char {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.5s forwards;
+}
+
+/* Keyframes for fade-in up */
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------------- Rooms Cards (Luxury Style) ---------------- */
+.room-card {
+  border: none;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background: #0b3d2e;
+  color: #fff;
+  margin-bottom: 30px;
+}
+
+.room-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 40px rgba(0,0,0,0.6);
+}
+
+/* Slider for multiple images */
+.room-slider .room-slide {
+  height: 250px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 20px;
+  position: relative;
+}
+
+/* Room Details */
+.room-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--gold);
+}
+
+.room-subtitle {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #e5e5e5;
+}
+
+.room-desc {
+  font-size: 0.95rem;
+  color: #e5e5e5;
+  margin-top: 10px;
+}
+
+/* Price + Book Button */
+.room-price {
+  font-weight: 600;
+  color: var(--gold);
+  font-size: 1rem;
+}
+
+.btn-theme {
+  background: linear-gradient(45deg, var(--gold), var(--gold-light));
+  color: #000;
+  font-weight: 600;
+  border-radius: 25px;
+  padding: 6px 18px;
+  box-shadow: 0 0 12px rgba(212,175,55,0.6);
+  transition: all 0.3s ease;
+}
+
+.btn-theme:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 20px rgba(212,175,55,0.9);
+}
+
+/* ---------------- Responsive ---------------- */
+@media(max-width:768px){
+  .room-slider .room-slide { height: 180px; }
+  .room-title { font-size: 1.2rem; }
+  .room-subtitle { font-size: 0.9rem; }
+}
+/* ---------------- Hotel Info Section ---------------- */
+.hotel-info-section {
+  background: rgba(0, 61, 46, 0.05); /* subtle green tint */
+  border-radius: 20px;
+  padding: 60px 20px;
+  margin: 40px 0;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* Heading */
+.hotel-info-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: var(--gold);
+  margin-bottom: 20px;
+  animation: fadeInUp 1s ease forwards;
+}
+
+/* Paragraph */
+.hotel-info-desc {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.2rem;
+  color: #0b3d2e; /* deep green */
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.6;
+  opacity: 0;
+  animation: fadeInUp 1s ease forwards;
+  animation-delay: 0.5s;
+}
+
+/* Highlight text */
+.highlight-text {
+  color: var(--gold);
+  font-weight: 600;
+}
+
+/* Keyframes for fade-in-up animation */
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(20px);}
+  100% { opacity: 1; transform: translateY(0);}
+}
+
+/* Responsive */
+@media(max-width:768px) {
+  .hotel-info-title {
+    font-size: 2rem;
+  }
+
+  .hotel-info-desc {
+    font-size: 1rem;
+  }
+}

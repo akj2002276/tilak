@@ -1,0 +1,137 @@
+/* ==========================
+   LUXURY NAVBAR THEME
+========================== */
+
+.lux-navbar {
+  padding: 15px 0;
+  transition: all 0.4s ease;
+  background: transparent;
+}
+
+.lux-navbar.scrolled {
+  background: rgba(11, 61, 46, 0.9);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* ==========================
+   LOGO IMAGE
+========================== */
+
+.logo-brand img {
+  height: 50px;
+  width: 200px;
+  transition: all 0.3s ease;
+}
+
+.lux-navbar.scrolled .logo-brand img {
+  height: 38px;
+}
+
+/* ==========================
+   LOGO TEXT (Luxury Gradient)
+========================== */
+
+.logo-text {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+
+  /* Fallback color */
+  color: var(--gold);
+
+  /* Gradient text */
+  background: linear-gradient(45deg, var(--gold), var(--gold-light));
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  position: relative;
+  transition: all 0.3s ease;
+
+  /* Entry animation */
+  opacity: 0;
+  transform: translateY(-20px);
+  animation: slideInLogo 1s forwards;
+}
+
+/* Glow underline */
+.logo-text::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 100%;
+  height: 4px;
+  background: rgba(212, 175, 55, 0.5);
+  filter: blur(4px);
+  border-radius: 2px;
+}
+
+/* Shrink logo on scroll */
+.lux-navbar.scrolled .logo-text {
+  font-size: 1.5rem;
+}
+
+/* ==========================
+   NAV LINKS
+========================== */
+
+.nav-anim-link {
+  color: white !important;
+  font-weight: 500;
+  margin: 0 12px;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.nav-anim-link::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background: var(--gold);
+  left: 0;
+  bottom: -5px;
+  transition: width 0.3s ease;
+}
+
+.nav-anim-link:hover {
+  color: var(--gold) !important;
+}
+
+.nav-anim-link:hover::after {
+  width: 100%;
+}
+
+/* ==========================
+   MOBILE MENU
+========================== */
+
+.offcanvas {
+  background: var(--green-dark);
+  color: white;
+}
+
+.offcanvas .nav-link {
+  font-size: 1.2rem;
+  margin: 10px 0;
+  color: white !important;
+}
+
+.offcanvas .nav-link:hover {
+  color: var(--gold) !important;
+}
+
+/* ==========================
+   ANIMATIONS
+========================== */
+
+@keyframes slideInLogo {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
